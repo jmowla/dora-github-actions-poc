@@ -1,5 +1,8 @@
 # Datadog DORA and CI Visibility PoC
 
+> **Personal proof of concept.** I created this repository to experiment with Datadog DORA Metrics and CI Visibility.
+> The code and setup notes are provided for personal experimentation and reference only.
+
 Run a healthy release, a breaking release, and a hotfix from [GitHub Actions](https://github.com/jmowla/dora-github-actions-poc/actions/workflows/deploy.yml).
 DORA records when each release deployed and how long recovery took. CI Visibility shows the workflow, jobs, and steps behind each release. The PoC simulates a deploy by copying
 `health.txt` to a temporary file on the runner, then uses a smoke check to read the deployed file.
